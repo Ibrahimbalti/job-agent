@@ -1,11 +1,14 @@
-# My profile (sample: replace with your own)
+# My profile
 
-This repo is public, so do not put your phone number, email or home address here.
-
-- Name: Ali Sample
+- Name: Muhammad Ibrahim
 - City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Looking for: senior frontend or full stack developer jobs (React, Next.js, TypeScript)
+- Level: senior, 4+ years of experience
+- Frontend skills: React, Next.js, TypeScript, Tailwind CSS, Redux Toolkit, RTK Query, WCAG 2.1 AA accessibility
+- Backend skills: Node.js, Express, Django
+- Projects:
+  - RealGigPay (realgigpay.com): a fee and earnings calculator for freelancers
+  - FlowStackLab (flowstacklab.cloud): my own web project
+  - AgencyOS: a multi-tenant SaaS for insurance agencies
+- Experience: 4+ years as a frontend developer, in company roles and freelance
 - Languages: Urdu, English
